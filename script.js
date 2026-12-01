@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ونش إسلام للإنقاذ — Interactive Behavior (Vanilla JS)
+   ونش المستشار للإنقاذ — Interactive Behavior (Vanilla JS)
    ========================================================================== */
 (function () {
   'use strict';
@@ -179,7 +179,7 @@
       const destination = document.getElementById('req-destination').value.trim();
 
       const lines = [
-        'السلام عليكم، أطلب ونش إسلام للإنقاذ:',
+        'السلام عليكم، أطلب ونش المستشار للإنقاذ:',
         `• المنطقة: ${area}`,
         `• نوع المركبة: ${vehicle}`,
         `• الخدمة المطلوبة: ${issue}`,
